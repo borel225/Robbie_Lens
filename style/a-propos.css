@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.carre-contenu {
+    border-right: 1px solid #8e86b5;
+    border-bottom: 1px solid #8e86b5;
+    padding: 50px;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 80px;
+  }
+  
+  .carre-contenu h2 {
+    margin-top: 30px;
+  }
+  
+  .carre-contenu ul {
+    margin-top: 30px;
+  }
+  
+  .carre-contenu + div {
+    text-align: center;
+  }
+  
+  .a-propos-main {
+    margin: auto;
+  }
+  
+  table {
+    color: white;
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  td,
+  th {
+    padding: 15px;
+    border: 1px solid #a5b4fc;
+  }
+  
+  td {
+    padding: 80px;
+  }
+  
+ 
+  
+  h1 {
+    text-align: center;
+  }
+
+  .ma-photo img{
+    width: 200px;
+    height: 200px;
+  }
+
+  .section-ma-photo{
+    position: relative; /* sert de référence pour positionner le carré */
+    display: inline-block; /* s’adapte à la taille du contenu */
+  }
+
+  .ma-photo{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    position: relative;
+    z-index: 1; /* reste au-dessus du carré */
+  }
+
+  .carre-photo2 {
+    position: absolute;
+    bottom: -5px;   /* décale vers le bas */
+    right: -5px;    /* décale vers la droite */
+    width: 50%;      /* largeur du carré */
+    height: 60%;     /* hauteur du carré */
+    background-color: #2C2E51;
+    opacity: 0.7;
+    z-index: 0;      /* derrière les photos */
+  }
+
+    /* pour les element de pa page tarif */
+
+    .contactez-moi{
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .contactez-moi h2{
+      color:#a5b4fc;
+      font-size: 35px;
+    }
+
+    .box-principale{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      padding-top: 100px;
+    }
+
+    .box{
+      width: 280px;
+      height: 280px ;
+      border-right : 2px solid #a5b4fc;
+      border-bottom : 2px solid #a5b4fc;
+    }
+
+    h3, h4{
+      color:#a5b4fc;
+      margin-bottom: 25px;
+
+    } 
+    
+    .box p{
+      margin-bottom: 10px;
+    }
+  
+    .section-tarifs h2{
+      color:#a5b4fc;
+      margin-bottom: 35px;
+      font-size: 35px;
+
+    }
+
+  @media screen and (max-width: 996px) {
+    .section-tarifs {
+      display: none;
+    }
+  }
